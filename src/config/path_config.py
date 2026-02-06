@@ -1,0 +1,6 @@
+raw_dir_bnk = "C:/Users/user/Documents/NESA/Muthoot/Bank-recodes"
+raw_dir_ledger = "C:/Users/user/Documents/NESA/Muthoot/Ledger-reports"
+clean_dir_bnk = "C:/Users/user/Documents/NESA/Muthoot/Bank-recodes/cleaned_files"
+clean_dir_ledger = "C:/Users/user/Documents/NESA/Muthoot/Ledger-reports/cleaned_files"
+cust_json = "C:/Users/user/Documents/NESA/Muthoot/Data Cleaning/customer_names.json"
+output_format = "csv" 

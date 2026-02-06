@@ -1,0 +1,7 @@
+numpy
+pandas
+PyYAML
+dotenv
+xlrd
+pyarrow
+fastparquet

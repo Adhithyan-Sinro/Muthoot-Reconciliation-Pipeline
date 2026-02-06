@@ -1,0 +1,24 @@
+anchors:
+  name:
+    - "PAID TO3"
+    - "PAY TO"
+    - "FAVOUR OF"
+    - "TO"
+    - "ISSUED TO"
+    - "NAME"
+    - "CUST NAME"
+    - "CHEQUE :#"
+    - "CUSTOMER NAME"
+    - "CUS NAME"
+
+  cheque:
+    - "CHEQUE"
+    - "CHQ"
+    - "CHEQ"
+    - "CHQNO"
+    - "CHE NO"
+    - "cheque"
+
+thresholds:
+  name_similarity: 0.6
+  min_confidence: 0.75
